@@ -1,0 +1,1 @@
+import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{t}from"./react-DA8VsUAm.js";import{O as n,a as r}from"./is-DZOxEYHy.js";var i=e(t()),a=(e,t)=>n(e)?!Array.isArray(e)&&r(e)&&!(0,i.isValidElement)(e)?{...t,...e}:{...t,title:e}:null;export{a as t};
